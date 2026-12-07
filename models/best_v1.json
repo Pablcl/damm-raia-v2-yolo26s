@@ -1,0 +1,264 @@
+{
+  "version": "v1",
+  "weights": "best_v1.pt",
+  "sha256": "d3cd8fcbcb18e404d2ff6713dfabdd53e3de4ec6ade3bc873023e5c5dd41e5b0",
+  "classes": {
+    "0": "DAMM",
+    "1": "TURIA",
+    "2": "CACAOLAT"
+  },
+  "activated_at": "2026-11-24T11:33:55.699601+00:00",
+  "imgsz": 512,
+  "evaluation": {
+    "precision": 0.9599673494189638,
+    "recall": 0.98989898989899,
+    "f1_from_mean_precision_recall": 0.974703435168012,
+    "f1_per_class": [
+      0.985295893257349,
+      0.9739941492920903,
+      0.9640282225877127
+    ],
+    "map50": 0.9931503267973856,
+    "map50_95": 0.7572976325178029,
+    "weights": "outputs\\training\\damm_v1\\weights\\best.pt",
+    "data": "outputs\\dataset_v1\\data.yaml",
+    "split": "test",
+    "weights_sha256": "d3cd8fcbcb18e404d2ff6713dfabdd53e3de4ec6ade3bc873023e5c5dd41e5b0",
+    "imgsz": 512,
+    "domain": "synthetic",
+    "fixed_operating_point": {
+      "confidence": 0.5,
+      "iou_match": 0.5,
+      "precision_micro": 0.90625,
+      "recall_micro": 0.9830508474576272,
+      "f1_micro": 0.943089430894309,
+      "counts": {
+        "tp": 58,
+        "fp": 6,
+        "fn": 1
+      },
+      "per_class": {
+        "DAMM": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "TURIA": {
+          "tp": 33,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.8918918918918919,
+          "recall": 1.0,
+          "f1": 0.9428571428571428
+        },
+        "CACAOLAT": {
+          "tp": 13,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.8666666666666667,
+          "recall": 0.9285714285714286,
+          "f1": 0.896551724137931
+        }
+      },
+      "per_image": [
+        {
+          "filename": "agent01_individual_p1_0002.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 1,
+          "matched_boxes": 1
+        },
+        {
+          "filename": "agent01_individual_p2_0002.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 1,
+          "matched_boxes": 1
+        },
+        {
+          "filename": "agent01_individual_p2_0003.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 0,
+          "matched_boxes": 0
+        },
+        {
+          "filename": "agent01_individual_p2_0004.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 1,
+          "matched_boxes": 1
+        },
+        {
+          "filename": "agent02_same_p1_0005.png",
+          "expected_boxes": 3,
+          "predicted_boxes": 3,
+          "matched_boxes": 3
+        },
+        {
+          "filename": "agent02_same_p1_0006.png",
+          "expected_boxes": 4,
+          "predicted_boxes": 4,
+          "matched_boxes": 4
+        },
+        {
+          "filename": "agent02_same_p1_0019.png",
+          "expected_boxes": 2,
+          "predicted_boxes": 2,
+          "matched_boxes": 2
+        },
+        {
+          "filename": "agent02_same_p2_0004.png",
+          "expected_boxes": 2,
+          "predicted_boxes": 2,
+          "matched_boxes": 2
+        },
+        {
+          "filename": "agent02_same_p3_0001.png",
+          "expected_boxes": 4,
+          "predicted_boxes": 4,
+          "matched_boxes": 4
+        },
+        {
+          "filename": "agent04_difficult_low_0001.png",
+          "expected_boxes": 3,
+          "predicted_boxes": 3,
+          "matched_boxes": 3
+        },
+        {
+          "filename": "agent04_difficult_low_0019.png",
+          "expected_boxes": 4,
+          "predicted_boxes": 5,
+          "matched_boxes": 4
+        },
+        {
+          "filename": "agent04_difficult_low_0021.png",
+          "expected_boxes": 4,
+          "predicted_boxes": 5,
+          "matched_boxes": 4
+        },
+        {
+          "filename": "agent04_difficult_low_0028.png",
+          "expected_boxes": 3,
+          "predicted_boxes": 5,
+          "matched_boxes": 3
+        },
+        {
+          "filename": "agent04_difficult_medium_0001.png",
+          "expected_boxes": 5,
+          "predicted_boxes": 5,
+          "matched_boxes": 5
+        },
+        {
+          "filename": "agent05_occlusion_0004.png",
+          "expected_boxes": 3,
+          "predicted_boxes": 3,
+          "matched_boxes": 3
+        },
+        {
+          "filename": "img_014.png",
+          "expected_boxes": 5,
+          "predicted_boxes": 6,
+          "matched_boxes": 5
+        },
+        {
+          "filename": "img_016.png",
+          "expected_boxes": 4,
+          "predicted_boxes": 5,
+          "matched_boxes": 4
+        },
+        {
+          "filename": "realistic_048.png",
+          "expected_boxes": 2,
+          "predicted_boxes": 2,
+          "matched_boxes": 2
+        },
+        {
+          "filename": "single_cacaolat_006.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 1,
+          "matched_boxes": 1
+        },
+        {
+          "filename": "single_cacaolat_007.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 1,
+          "matched_boxes": 1
+        },
+        {
+          "filename": "single_cacaolat_013.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 1,
+          "matched_boxes": 1
+        },
+        {
+          "filename": "single_damm_009.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 1,
+          "matched_boxes": 1
+        },
+        {
+          "filename": "single_damm_019.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 1,
+          "matched_boxes": 1
+        },
+        {
+          "filename": "single_turia_012.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 1,
+          "matched_boxes": 1
+        },
+        {
+          "filename": "single_turia_019.png",
+          "expected_boxes": 1,
+          "predicted_boxes": 1,
+          "matched_boxes": 1
+        }
+      ],
+      "mean_inference_ms": 28.875527982600033
+    },
+    "low_threshold_confusion_matrix": [
+      [
+        12.0,
+        0.0,
+        0.0,
+        605.0
+      ],
+      [
+        0.0,
+        33.0,
+        0.0,
+        1588.0
+      ],
+      [
+        0.0,
+        0.0,
+        14.0,
+        2210.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "low_threshold_confidence": 0.001,
+    "confusion_matrix_note": "Matriz del barrido AP a confianza 0.001; para uso operativo consultar fixed_operating_point (confianza 0.5). Filas predicción, columnas referencia; última clase fondo."
+  },
+  "dataset": "C:\\Users\\monde\\VSCodeProjects\\Proyecto DAMM\\outputs\\dataset_v1",
+  "split_counts": {
+    "train": 112,
+    "val": 25,
+    "test": 25
+  },
+  "approved_images": 162,
+  "pending_review": 177,
+  "limitations": [
+    "Dataset sintético, sin validación industrial con vídeos reales.",
+    "Anotaciones revisadas por agente visual; no constituyen auditoría humana independiente.",
+    "Las imágenes pendientes de revisión no se han utilizado.",
+    "El test de v1 no contiene palés vacíos; la evaluación de falsos positivos en negativos reales sigue pendiente.",
+    "No se ha medido todavía la precisión del conteo sobre vídeos reales con verdad de referencia."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "min_confidence": 0.5,
+  "confirm_frames": 6,
+  "confirm_seconds": 0.6,
+  "stability_distance": 0.025,
+  "exit_frames": 5,
+  "exit_seconds": 0.4,
+  "occlusion_seconds": 2.0,
+  "reconcile_seconds": 4.0,
+  "reconcile_distance": 0.07,
+  "class_vote_ratio": 0.7,
+  "roi_overlap": 0.3,
+  "confirmation_gap_seconds": 0.15,
+  "coverage_ratio": 0.35,
+  "class_vote_seconds": 1.0
+}

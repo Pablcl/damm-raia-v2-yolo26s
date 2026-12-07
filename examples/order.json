@@ -1,0 +1,26 @@
+{
+  "order_id": "PEDIDO-001",
+  "items": [
+    {
+      "sequence": 1,
+      "picking_location": "A-01-02",
+      "sku": "SKU-001",
+      "product": "DAMM",
+      "quantity": 2
+    },
+    {
+      "sequence": 2,
+      "picking_location": "A-02-04",
+      "sku": "SKU-002",
+      "product": "TURIA",
+      "quantity": 2
+    },
+    {
+      "sequence": 3,
+      "picking_location": "B-01-03",
+      "sku": "SKU-003",
+      "product": "CACAOLAT",
+      "quantity": 2
+    }
+  ]
+}

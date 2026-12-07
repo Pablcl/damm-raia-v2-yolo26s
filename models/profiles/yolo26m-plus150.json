@@ -1,0 +1,7 @@
+{
+  "weights": "candidates/yolo26m-plus150.pt",
+  "multiscale": false,
+  "imgsz": 320,
+  "version": "v2-yolo26m-plus150-experimental",
+  "min_confidence": 0.5
+}

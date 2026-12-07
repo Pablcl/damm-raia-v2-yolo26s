@@ -1,0 +1,178 @@
+﻿filename,reason
+agent01_negative_0005.png,Objeto pequeÃƒÂ±o en el fondo de identidad dudosa; no asumir negativo.
+agent02_same_p1_0003.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0007.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0008.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0010.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0011.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0012.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0014.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0015.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0016.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0017.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0018.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p2_0001.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p2_0003.png,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p2_0007.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0008.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0010.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0011.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0012.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0016.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0017.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0018.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0002.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0003.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0007.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0008.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0010.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0011.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0012.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0014.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0015.png,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0016.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent02_same_p3_0017.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent02_same_p3_0018.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0001.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0002.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0004.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0005.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0006.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0008.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0001.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0002.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0004.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0005.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0006.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0007.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p3_0001.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p3_0003.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p3_0005.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p3_0007.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p3_0008.png,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p2_p3_0001.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent03_mix_p2_p3_0002.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent03_mix_p2_p3_0003.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent03_mix_p2_p3_0005.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent03_mix_p2_p3_0007.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent03_mix_p2_p3_0008.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_high_0001.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_high_0002.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_high_0003.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0002.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0003.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0004.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0006.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0007.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0008.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0009.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0010.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0011.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0013.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0014.png,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0017.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0018.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0020.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0022.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0023.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0024.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0025.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0026.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0027.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0029.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_medium_0002.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0002.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0003.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0005.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0006.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0007.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0008.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0009.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0010.png,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0011.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0012.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0013.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0015.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0016.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0017.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0018.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0019.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0020.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0021.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0022.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0023.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0024.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0025.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0026.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0027.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0028.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0030.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0031.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0032.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0033.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0034.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0035.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+img_001.png,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+img_003.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_005.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_006.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_007.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_009.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_010.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_012.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_013.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_015.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_017.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_018.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_019.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_022.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_023.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_025.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_026.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_027.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_028.png,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_029.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_030.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_032.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_035.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_036.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_037.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_039.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_040.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_041.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_042.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_043.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_044.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_045.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_046.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_047.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_049.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+realistic_001.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+realistic_003.png,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+realistic_011.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_012.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_015.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_016.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_017.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_018.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_019.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_021.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_022.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_023.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_027.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_029.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_031.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_032.png,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_033.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_035.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_036.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_037.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_038.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_039.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_040.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_041.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_044.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_045.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_050.png,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+single_cacaolat_018.png,Base amarilla inferior posiblemente segunda caja truncada; revisar imagen original antes de etiquetar como caja ÃƒÂºnica.
+single_turia_014.png,FotografÃƒÂ­a invertida con otra caja/botellas parcialmente visibles en el borde inferior: revisar nÃƒÂºmero de instancias.

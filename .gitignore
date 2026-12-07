@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+outputs/
+models/*.pt
+dataset/
+*.log
+
+/unity/[Ll]ibrary/
+/unity/[Tt]emp/
+/unity/[Ll]ogs/
+/unity/[Oo]bj/
+/unity/[Uu]ser[Ss]ettings/
+
+# Local environments, model experiments and generated data
+.ruff_cache/
+/runs/
+/weights/
+*.pt
+!/models/candidates/yolo26s-campaign.pt
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx

@@ -1,0 +1,15 @@
+{
+  "version": "v2_candidate",
+  "active": false,
+  "weights": "models\\candidates\\best_v2_candidate.pt",
+  "sha256": "137754da0c1762935d31e4f076e71081e53ce38f639c5dddb078a6b94ae9688c",
+  "reason": "No sustituye v1: mejores métricas sintéticas pero peor continuidad y eventos en el vídeo de diagnóstico.",
+  "training": "outputs/training/damm_v2_candidate",
+  "evaluation": "outputs/refinement_v2/evaluation_candidate/metrics.json",
+  "video_comparison": "outputs/refinement_v2/video_comparison.json",
+  "single_scale_comparison": "outputs/refinement_v2/video_comparison_single.json",
+  "training_images": 112,
+  "new_independent_images": 0,
+  "video_used_for_training": false,
+  "base": "models/best_v1.pt"
+}

@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-07T10:37:18.779323+00:00",
+  "evaluated_at": "2026-12-07T10:37:25.375236+00:00",
+  "model": {
+    "profile": "yolo26s-campaign",
+    "name": "YOLO26s",
+    "detector_confidence": 0.1,
+    "nms_iou": 0.5,
+    "nms": true,
+    "path": "models/candidates/yolo26s-campaign.pt",
+    "version": "v2-yolo26s-campaign",
+    "imgsz": 416,
+    "multiscale": false,
+    "min_confidence": 0.25,
+    "sha256": "bf1e8bf19047a5f93ababee797b97a1acdc0385b785804e709d62844d2bfa212",
+    "color_policy": "localized_agreement_only_v1",
+    "inference_policy": "single_scale",
+    "secondary_imgsz": null
+  },
+  "pipeline_fingerprint": "d43500cc5ca733bdad7caee8604cce77f77b54512463b86bb7a3445e87cd6054",
+  "images": {
+    "tp": 59,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.9833333333333333,
+    "recall": 1.0,
+    "f1": 0.9915966386554621,
+    "map50": 0.995,
+    "map50_95": 0.7012186953287708,
+    "image_count": 25,
+    "box_count": 59,
+    "negative_images": 0,
+    "confidence": 0.25,
+    "iou_match": 0.5,
+    "ap_min_confidence": 0.1,
+    "ap_note": "AP calculada desde la confianza mínima del detector, antes de ByteTrack. El punto fijo usa el umbral del contador.",
+    "per_class": [
+      {
+        "name": "DAMM",
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "expected": 12
+      },
+      {
+        "name": "TURIA",
+        "tp": 33,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "expected": 33
+      },
+      {
+        "name": "CACAOLAT",
+        "tp": 14,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9333333333333333,
+        "recall": 1.0,
+        "f1": 0.9655172413793104,
+        "expected": 14
+      }
+    ],
+    "per_image": [
+      {
+        "filename": "agent01_individual_p1_0002.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "agent01_individual_p2_0002.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "agent01_individual_p2_0003.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "agent01_individual_p2_0004.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "agent02_same_p1_0005.png",
+        "expected": 3,
+        "predicted": 3,
+        "matched": 3
+      },
+      {
+        "filename": "agent02_same_p1_0006.png",
+        "expected": 4,
+        "predicted": 4,
+        "matched": 4
+      },
+      {
+        "filename": "agent02_same_p1_0019.png",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2
+      },
+      {
+        "filename": "agent02_same_p2_0004.png",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2
+      },
+      {
+        "filename": "agent02_same_p3_0001.png",
+        "expected": 4,
+        "predicted": 4,
+        "matched": 4
+      },
+      {
+        "filename": "agent04_difficult_low_0001.png",
+        "expected": 3,
+        "predicted": 3,
+        "matched": 3
+      },
+      {
+        "filename": "agent04_difficult_low_0019.png",
+        "expected": 4,
+        "predicted": 4,
+        "matched": 4
+      },
+      {
+        "filename": "agent04_difficult_low_0021.png",
+        "expected": 4,
+        "predicted": 5,
+        "matched": 4
+      },
+      {
+        "filename": "agent04_difficult_low_0028.png",
+        "expected": 3,
+        "predicted": 3,
+        "matched": 3
+      },
+      {
+        "filename": "agent04_difficult_medium_0001.png",
+        "expected": 5,
+        "predicted": 5,
+        "matched": 5
+      },
+      {
+        "filename": "agent05_occlusion_0004.png",
+        "expected": 3,
+        "predicted": 3,
+        "matched": 3
+      },
+      {
+        "filename": "img_014.png",
+        "expected": 5,
+        "predicted": 5,
+        "matched": 5
+      },
+      {
+        "filename": "img_016.png",
+        "expected": 4,
+        "predicted": 4,
+        "matched": 4
+      },
+      {
+        "filename": "realistic_048.png",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2
+      },
+      {
+        "filename": "single_cacaolat_006.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_cacaolat_007.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_cacaolat_013.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_damm_009.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_damm_019.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_turia_012.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_turia_019.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      }
+    ],
+    "dataset_sha256": "27a3e58cd7be6fcde63443740e4405fb39c6e50216921cb6c7abe6897aad2068",
+    "split": "test",
+    "domain": "synthetic"
+  },
+  "videos": [],
+  "video_scene_count": 0,
+  "limitations": [
+    "Test pequeño de 25 imágenes sintéticas, ya consultado en ajustes anteriores; no es una nueva prueba ciega.",
+    "El test no contiene palés vacíos ni negativos para medir falsas alarmas en ellos.",
+    "Las etiquetas fueron revisadas por agente visual, sin auditoría humana independiente.",
+    "Las métricas de imágenes evalúan la detección; los eventos de vídeo evalúan seguimiento y conteo."
+  ],
+  "artifact": "outputs\\v2\\evaluations\\runtime-yolo26s-campaign-20261207-113714",
+  "training_id": "train_bf1e8bf19047a5f9",
+  "title": "Test de la configuración de la aplicación",
+  "kind": "runtime_test",
+  "evaluation_id": "eval_a320e93618efb593"
+}

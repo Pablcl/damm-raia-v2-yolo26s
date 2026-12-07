@@ -1,0 +1,1793 @@
+{
+  "0": {},
+  "1": {},
+  "2": {
+    "keep": [],
+    "add": [
+      [
+        0,
+        0.3,
+        0.13,
+        0.645,
+        0.91
+      ]
+    ],
+    "note": "Contorno DAMM aÃ±adido manualmente; propuesta ausente."
+  },
+  "3": {
+    "keep": [],
+    "add": [
+      [
+        0,
+        0,
+        0.2,
+        0.335,
+        1
+      ]
+    ],
+    "note": "Caja truncada por borde izquierdo; contorno corregido."
+  },
+  "4": {},
+  "5": {
+    "keep": [
+      0
+    ]
+  },
+  "6": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.44,
+        0.33,
+        0.57,
+        0.61
+      ]
+    ]
+  },
+  "7": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.26,
+        0.015,
+        0.68,
+        0.89
+      ]
+    ]
+  },
+  "8": {},
+  "9": {},
+  "10": {},
+  "11": {},
+  "12": {},
+  "13": {},
+  "14": {},
+  "15": {
+    "keep": [],
+    "negative": true,
+    "note": "Negativo revisado visualmente, sin productos objetivo."
+  },
+  "16": {
+    "keep": [],
+    "negative": true,
+    "note": "Negativo revisado visualmente, sin productos objetivo."
+  },
+  "17": {
+    "keep": [],
+    "negative": true,
+    "note": "Negativo revisado visualmente, sin productos objetivo."
+  },
+  "18": {
+    "keep": [],
+    "negative": true,
+    "note": "Negativo revisado visualmente, sin productos objetivo."
+  },
+  "19": {
+    "exclude": "Objeto pequeÃ±o en el fondo de identidad dudosa; no asumir negativo."
+  },
+  "20": {
+    "keep": [],
+    "add": [
+      [
+        1,
+        0.415,
+        0.075,
+        0.595,
+        0.38
+      ],
+      [
+        1,
+        0.315,
+        0.375,
+        0.505,
+        0.75
+      ],
+      [
+        1,
+        0.505,
+        0.38,
+        0.704,
+        0.75
+      ]
+    ]
+  },
+  "21": {
+    "keep": [
+      0,
+      1
+    ]
+  },
+  "22": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "23": {},
+  "24": {
+    "keep": [],
+    "add": [
+      [
+        1,
+        0.412,
+        0.07,
+        0.588,
+        0.372
+      ],
+      [
+        1,
+        0.505,
+        0.13,
+        0.681,
+        0.428
+      ],
+      [
+        1,
+        0.6,
+        0.18,
+        0.78,
+        0.53
+      ]
+    ]
+  },
+  "25": {},
+  "26": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "27": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "28": {},
+  "29": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "30": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "31": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "32": {},
+  "33": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "34": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "35": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "36": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "37": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "38": {
+    "keep": [],
+    "add": [
+      [
+        1,
+        0.44,
+        0.157,
+        0.614,
+        0.52
+      ],
+      [
+        1,
+        0.572,
+        0.19,
+        0.724,
+        0.55
+      ]
+    ]
+  },
+  "39": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "40": {},
+  "41": {
+    "exclude": "Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar."
+  },
+  "42": {},
+  "43": {},
+  "44": {},
+  "45": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "46": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "47": {},
+  "48": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "49": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "50": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "51": {},
+  "52": {},
+  "53": {},
+  "54": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "55": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "56": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "57": {
+    "add": [
+      [
+        2,
+        0.275,
+        0.455,
+        0.51,
+        0.85
+      ]
+    ],
+    "note": "AÃ±adido contorno de caja amarilla delantera omitida por el asistente."
+  },
+  "58": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "59": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "60": {},
+  "61": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.505,
+        0.17,
+        0.655,
+        0.42
+      ],
+      [
+        2,
+        0.58,
+        0.27,
+        0.72,
+        0.61
+      ],
+      [
+        2,
+        0.65,
+        0.41,
+        0.83,
+        0.75
+      ]
+    ],
+    "note": "Tres cajas identificadas visualmente; contornos aÃ±adidos manualmente."
+  },
+  "62": {},
+  "63": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "64": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "65": {},
+  "66": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "67": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "68": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "69": {},
+  "70": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "71": {
+    "exclude": "Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃ³n individual."
+  },
+  "72": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "73": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "74": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "75": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "76": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "77": {
+    "classes": {
+      "1": 1
+    },
+    "add": [
+      [
+        2,
+        0.588,
+        0.47,
+        0.73,
+        0.74
+      ]
+    ],
+    "note": "TURIA corregida por logo visible; aÃ±adida CACAOLAT trasera derecha."
+  },
+  "78": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "79": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "80": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "81": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.19,
+        0.127,
+        0.364,
+        0.36
+      ],
+      [
+        2,
+        0.177,
+        0.31,
+        0.33,
+        0.57
+      ],
+      [
+        2,
+        0.157,
+        0.476,
+        0.339,
+        0.8
+      ],
+      [
+        1,
+        0.652,
+        0.125,
+        0.8,
+        0.37
+      ],
+      [
+        1,
+        0.659,
+        0.35,
+        0.8,
+        0.63
+      ],
+      [
+        1,
+        0.669,
+        0.5,
+        0.82,
+        0.81
+      ]
+    ]
+  },
+  "82": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "83": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "84": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "85": {},
+  "86": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "87": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "88": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "89": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "90": {},
+  "91": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "92": {},
+  "93": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "94": {},
+  "95": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "96": {
+    "keep": [
+      0,
+      1,
+      2
+    ],
+    "add": [
+      [
+        2,
+        0.544,
+        0.13,
+        0.7,
+        0.4
+      ],
+      [
+        0,
+        0.542,
+        0.49,
+        0.737,
+        0.82
+      ]
+    ]
+  },
+  "97": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "98": {
+    "exclude": "Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales."
+  },
+  "99": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "100": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "101": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "102": {},
+  "103": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "104": {},
+  "105": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "106": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "107": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "108": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "109": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "110": {
+    "add": [
+      [
+        1,
+        0.47,
+        0.36,
+        0.6,
+        0.61
+      ]
+    ]
+  },
+  "111": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "112": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "113": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "114": {
+    "classes": {
+      "1": 1
+    }
+  },
+  "115": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "116": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "117": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "118": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "119": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "120": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "121": {},
+  "122": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "123": {
+    "exclude": "RevisiÃ³n necesaria: instancias omitidas/fusionadas, oclusiÃ³n o cajas del fondo de delimitaciÃ³n dudosa."
+  },
+  "124": {
+    "classes": {
+      "0": 1
+    },
+    "add": [
+      [
+        0,
+        0.44,
+        0.275,
+        0.6,
+        0.64
+      ]
+    ],
+    "note": "Ajuste final del borde superior DAMM tras revisar la superposición final."
+  },
+  "125": {
+    "add": [
+      [
+        1,
+        0.33,
+        0.375,
+        0.52,
+        0.79
+      ]
+    ]
+  },
+  "126": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "127": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "128": {
+    "keep": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "129": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "130": {
+    "add": [
+      [
+        2,
+        0.53,
+        0.32,
+        0.71,
+        0.69
+      ]
+    ]
+  },
+  "131": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "132": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "133": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "134": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "135": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "136": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "137": {},
+  "138": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "139": {
+    "add": [
+      [
+        2,
+        0.46,
+        0.18,
+        0.63,
+        0.45
+      ]
+    ]
+  },
+  "140": {
+    "add": [
+      [
+        1,
+        0.3,
+        0.335,
+        0.49,
+        0.63
+      ]
+    ]
+  },
+  "141": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "142": {},
+  "143": {},
+  "144": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "145": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "146": {
+    "keep": [
+      0,
+      1,
+      3
+    ],
+    "classes": {
+      "1": 1
+    },
+    "note": "TURIA clasificada visualmente por cuerpo/logotipo; rechazadas propuestas sobre film y mÃ¡quina."
+  },
+  "147": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "148": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "149": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "150": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "151": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "152": {
+    "exclude": "Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃ³n."
+  },
+  "153": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "154": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "155": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "156": {
+    "classes": {
+      "0": 1
+    },
+    "add": [
+      [
+        2,
+        0.32,
+        0.37,
+        0.59,
+        0.73
+      ]
+    ]
+  },
+  "157": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "158": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "159": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "160": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "161": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "162": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "163": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "164": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "165": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "166": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "167": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "168": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "169": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "170": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "171": {
+    "classes": {
+      "1": 1
+    }
+  },
+  "172": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "173": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "174": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "175": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "176": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "177": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "178": {
+    "classes": {
+      "0": 1
+    },
+    "note": "Tres cajas visibles, incluida DAMM en las manos del operario; TURIA corregida por apariencia/logotipo."
+  },
+  "179": {
+    "exclude": "OclusiÃ³n/apilamiento/manipulaciÃ³n con contornos incompletos o fusionados; revisar antes de incorporarla."
+  },
+  "180": {},
+  "181": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "182": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.26,
+        0.06,
+        0.45,
+        0.39
+      ],
+      [
+        2,
+        0.44,
+        0.067,
+        0.63,
+        0.4
+      ],
+      [
+        2,
+        0.617,
+        0.083,
+        0.8,
+        0.41
+      ],
+      [
+        2,
+        0.224,
+        0.36,
+        0.43,
+        0.73
+      ],
+      [
+        2,
+        0.415,
+        0.365,
+        0.625,
+        0.73
+      ],
+      [
+        2,
+        0.61,
+        0.36,
+        0.81,
+        0.73
+      ]
+    ],
+    "note": "Seis cajas CACAOLAT anotadas manualmente por contorno visible; no una caja por pila."
+  },
+  "183": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "184": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "185": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "186": {
+    "add": [
+      [
+        2,
+        0.56,
+        0.34,
+        0.76,
+        0.7
+      ]
+    ]
+  },
+  "187": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "188": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "189": {
+    "keep": [
+      0,
+      1,
+      2
+    ]
+  },
+  "190": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "191": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "192": {
+    "keep": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "add": [
+      [
+        1,
+        0.258,
+        0.18,
+        0.414,
+        0.43
+      ]
+    ]
+  },
+  "193": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "194": {
+    "keep": [
+      0,
+      1,
+      2,
+      5
+    ]
+  },
+  "195": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "196": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "197": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "198": {
+    "add": [
+      [
+        1,
+        0.39,
+        0.15,
+        0.635,
+        0.4
+      ]
+    ]
+  },
+  "199": {},
+  "200": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "201": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "202": {},
+  "203": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "204": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "205": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "206": {
+    "exclude": "Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃ³n de instancias."
+  },
+  "207": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "208": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "209": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.13,
+        0.165,
+        0.34,
+        0.46
+      ],
+      [
+        2,
+        0.15,
+        0.4,
+        0.34,
+        0.66
+      ],
+      [
+        1,
+        0.395,
+        0.14,
+        0.56,
+        0.41
+      ],
+      [
+        1,
+        0.4,
+        0.36,
+        0.56,
+        0.56
+      ],
+      [
+        0,
+        0.67,
+        0.16,
+        0.89,
+        0.45
+      ],
+      [
+        0,
+        0.67,
+        0.395,
+        0.89,
+        0.66
+      ]
+    ],
+    "note": "Seis cajas, dos por columna; anotadas individualmente, no agrupadas por pila."
+  },
+  "210": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "211": {},
+  "212": {
+    "add": [
+      [
+        2,
+        0.143,
+        0.43,
+        0.322,
+        0.74
+      ]
+    ]
+  },
+  "213": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "214": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "215": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "216": {},
+  "217": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "218": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "219": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "220": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "221": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "222": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "223": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "224": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "225": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "226": {},
+  "227": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "228": {},
+  "229": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "230": {},
+  "231": {
+    "exclude": "RevisiÃ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo."
+  },
+  "232": {},
+  "233": {
+    "keep": [],
+    "add": [
+      [
+        1,
+        0.285,
+        0.285,
+        0.535,
+        0.66
+      ],
+      [
+        1,
+        0.512,
+        0.29,
+        0.735,
+        0.66
+      ]
+    ]
+  },
+  "234": {},
+  "235": {},
+  "236": {},
+  "237": {},
+  "238": {
+    "add": [
+      [
+        2,
+        0.42,
+        0.17,
+        0.61,
+        0.5
+      ],
+      [
+        1,
+        0.245,
+        0.5,
+        0.425,
+        0.72
+      ],
+      [
+        2,
+        0.62,
+        0.5,
+        0.805,
+        0.74
+      ]
+    ]
+  },
+  "239": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "240": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "241": {
+    "keep": [
+      0
+    ],
+    "add": [
+      [
+        1,
+        0.3,
+        0.3,
+        0.52,
+        0.64
+      ],
+      [
+        2,
+        0.48,
+        0.19,
+        0.7,
+        0.65
+      ]
+    ]
+  },
+  "242": {
+    "classes": {
+      "0": 1
+    },
+    "add": [
+      [
+        2,
+        0.54,
+        0.13,
+        0.75,
+        0.49
+      ],
+      [
+        1,
+        0.53,
+        0.43,
+        0.74,
+        0.82
+      ]
+    ]
+  },
+  "243": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "244": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "245": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "246": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "247": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "248": {},
+  "249": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "250": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "251": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "252": {
+    "classes": {
+      "4": 1
+    }
+  },
+  "253": {
+    "keep": [],
+    "add": [
+      [
+        0,
+        0.117,
+        0.16,
+        0.335,
+        0.48
+      ],
+      [
+        2,
+        0.321,
+        0.16,
+        0.515,
+        0.475
+      ],
+      [
+        1,
+        0.509,
+        0.155,
+        0.701,
+        0.47
+      ],
+      [
+        0,
+        0.694,
+        0.15,
+        0.891,
+        0.47
+      ],
+      [
+        0,
+        0.087,
+        0.455,
+        0.32,
+        0.925
+      ],
+      [
+        1,
+        0.3,
+        0.455,
+        0.52,
+        0.93
+      ],
+      [
+        0,
+        0.51,
+        0.455,
+        0.735,
+        0.93
+      ],
+      [
+        1,
+        0.727,
+        0.46,
+        0.966,
+        0.93
+      ]
+    ]
+  },
+  "254": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.205,
+        0.06,
+        0.42,
+        0.42
+      ],
+      [
+        1,
+        0.41,
+        0.08,
+        0.605,
+        0.44
+      ],
+      [
+        0,
+        0.59,
+        0.095,
+        0.795,
+        0.443
+      ],
+      [
+        0,
+        0.19,
+        0.35,
+        0.4,
+        0.82
+      ],
+      [
+        2,
+        0.385,
+        0.37,
+        0.59,
+        0.85
+      ],
+      [
+        1,
+        0.57,
+        0.39,
+        0.78,
+        0.85
+      ]
+    ]
+  },
+  "255": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "256": {
+    "add": [
+      [
+        1,
+        0.29,
+        0.53,
+        0.51,
+        0.92
+      ],
+      [
+        2,
+        0.485,
+        0.49,
+        0.7,
+        0.92
+      ],
+      [
+        0,
+        0.67,
+        0.48,
+        0.86,
+        0.88
+      ]
+    ]
+  },
+  "257": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "258": {
+    "keep": [],
+    "add": [
+      [
+        0,
+        0.17,
+        0.18,
+        0.327,
+        0.51
+      ],
+      [
+        1,
+        0.312,
+        0.16,
+        0.459,
+        0.51
+      ],
+      [
+        2,
+        0.447,
+        0.14,
+        0.59,
+        0.5
+      ],
+      [
+        0,
+        0.576,
+        0.12,
+        0.72,
+        0.49
+      ],
+      [
+        1,
+        0.704,
+        0.1,
+        0.865,
+        0.49
+      ],
+      [
+        1,
+        0.15,
+        0.48,
+        0.329,
+        0.85
+      ],
+      [
+        0,
+        0.306,
+        0.45,
+        0.486,
+        0.88
+      ],
+      [
+        1,
+        0.464,
+        0.44,
+        0.64,
+        0.89
+      ],
+      [
+        0,
+        0.613,
+        0.425,
+        0.795,
+        0.88
+      ],
+      [
+        2,
+        0.762,
+        0.4,
+        0.943,
+        0.86
+      ]
+    ]
+  },
+  "259": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "260": {
+    "exclude": "Instancias fusionadas u oclusiÃ³n/fondo sin delimitaciÃ³n fiable; necesita revisiÃ³n antes de entrenamiento."
+  },
+  "261": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "262": {
+    "keep": [],
+    "add": [
+      [
+        0,
+        0.35,
+        0.04,
+        0.57,
+        0.38
+      ],
+      [
+        2,
+        0.55,
+        0.1,
+        0.76,
+        0.39
+      ],
+      [
+        0,
+        0.245,
+        0.27,
+        0.53,
+        0.81
+      ],
+      [
+        1,
+        0.455,
+        0.3,
+        0.75,
+        0.89
+      ]
+    ]
+  },
+  "263": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "264": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "265": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "266": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "267": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "268": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "269": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "270": {},
+  "271": {},
+  "272": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "273": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "274": {},
+  "275": {},
+  "276": {
+    "keep": [],
+    "add": [
+      [
+        1,
+        0.44,
+        0.157,
+        0.614,
+        0.52
+      ],
+      [
+        1,
+        0.572,
+        0.19,
+        0.724,
+        0.55
+      ]
+    ]
+  },
+  "277": {},
+  "278": {
+    "exclude": "OclusiÃ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas."
+  },
+  "279": {},
+  "280": {},
+  "281": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.48,
+        0.14,
+        0.955,
+        0.96
+      ]
+    ]
+  },
+  "282": {},
+  "283": {},
+  "284": {},
+  "285": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.15,
+        0.105,
+        0.84,
+        0.9
+      ]
+    ]
+  },
+  "286": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.35,
+        0.15,
+        0.975,
+        0.94
+      ]
+    ]
+  },
+  "287": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.02,
+        0.18,
+        0.5,
+        0.86
+      ]
+    ]
+  },
+  "288": {},
+  "289": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0,
+        0,
+        0.85,
+        0.99
+      ]
+    ]
+  },
+  "290": {},
+  "291": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.495,
+        0.16,
+        0.955,
+        0.81
+      ]
+    ]
+  },
+  "292": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.075,
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "293": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.125,
+        0.03,
+        0.94,
+        0.98
+      ]
+    ]
+  },
+  "294": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.12,
+        0.115,
+        0.88,
+        0.9
+      ]
+    ]
+  },
+  "295": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.11,
+        0.115,
+        0.9,
+        0.95
+      ]
+    ]
+  },
+  "296": {
+    "exclude": "Base amarilla inferior posiblemente segunda caja truncada; revisar imagen original antes de etiquetar como caja Ãºnica."
+  },
+  "297": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.085,
+        0.16,
+        0.235,
+        0.32
+      ]
+    ]
+  },
+  "298": {
+    "keep": [],
+    "add": [
+      [
+        2,
+        0.195,
+        0.02,
+        0.85,
+        0.9
+      ]
+    ]
+  },
+  "299": {},
+  "300": {},
+  "301": {
+    "keep": [],
+    "add": [
+      [
+        0,
+        0.44,
+        0.03,
+        0.97,
+        0.96
+      ]
+    ]
+  },
+  "302": {},
+  "303": {},
+  "304": {},
+  "305": {},
+  "306": {},
+  "307": {},
+  "308": {},
+  "309": {
+    "keep": [],
+    "add": [
+      [
+        0,
+        0.067,
+        0,
+        1,
+        0.91
+      ]
+    ]
+  },
+  "310": {},
+  "311": {},
+  "312": {
+    "keep": [],
+    "add": [
+      [
+        0,
+        0.1,
+        0.02,
+        0.93,
+        0.995
+      ]
+    ]
+  },
+  "313": {},
+  "314": {},
+  "315": {},
+  "316": {
+    "keep": [],
+    "add": [
+      [
+        0,
+        0.06,
+        0,
+        0.94,
+        1
+      ]
+    ]
+  },
+  "317": {},
+  "318": {},
+  "319": {},
+  "320": {
+    "keep": [],
+    "add": [
+      [
+        1,
+        0.15,
+        0.03,
+        0.8,
+        0.92
+      ]
+    ]
+  },
+  "321": {},
+  "322": {},
+  "323": {},
+  "324": {
+    "keep": [],
+    "add": [
+      [
+        1,
+        0.145,
+        0.025,
+        0.89,
+        0.94
+      ]
+    ]
+  },
+  "325": {
+    "keep": [
+      0
+    ]
+  },
+  "326": {
+    "keep": [],
+    "add": [
+      [
+        1,
+        0.29,
+        0.06,
+        0.965,
+        0.93
+      ]
+    ]
+  },
+  "327": {},
+  "328": {},
+  "329": {
+    "keep": [],
+    "add": [
+      [
+        1,
+        0,
+        0,
+        0.9,
+        1
+      ]
+    ]
+  },
+  "330": {},
+  "331": {},
+  "332": {
+    "exclude": "FotografÃ­a invertida con otra caja/botellas parcialmente visibles en el borde inferior: revisar nÃºmero de instancias."
+  },
+  "333": {},
+  "334": {},
+  "335": {
+    "classes": {
+      "0": 1
+    },
+    "note": "TURIA por cuerpo y logotipo; corregida propuesta amarilla debida a iluminaciÃ³n cÃ¡lida."
+  },
+  "336": {},
+  "337": {},
+  "338": {
+    "keep": [],
+    "add": [
+      [
+        1,
+        0.19,
+        0.12,
+        0.85,
+        0.98
+      ]
+    ]
+  }
+}

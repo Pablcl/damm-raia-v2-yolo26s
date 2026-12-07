@@ -1,0 +1,7 @@
+{
+  "version": "v2-yolo26s-hard-pilot",
+  "weights": "candidates/yolo26s-hard-pilot.pt",
+  "imgsz": 416,
+  "multiscale": false,
+  "min_confidence": 0.25
+}

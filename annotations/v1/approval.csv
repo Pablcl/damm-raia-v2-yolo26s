@@ -1,0 +1,340 @@
+filename,review_status,source_group,negative,note
+agent01_individual_p1_0001.png,approved,scene-000,false,"Reviewed contour, product and completeness."
+agent01_individual_p1_0002.png,approved,scene-001,false,"Reviewed contour, product and completeness."
+agent01_individual_p1_0003.png,approved,scene-002,false,Contorno DAMM aÃƒÂ±adido manualmente; propuesta ausente.
+agent01_individual_p1_0004.png,approved,scene-003,false,Caja truncada por borde izquierdo; contorno corregido.
+agent01_individual_p1_0005.png,approved,scene-004,false,"Reviewed contour, product and completeness."
+agent01_individual_p2_0001.png,approved,scene-005,false,"Reviewed contour, product and completeness."
+agent01_individual_p2_0002.png,approved,scene-006,false,"Reviewed contour, product and completeness."
+agent01_individual_p2_0003.png,approved,scene-007,false,"Reviewed contour, product and completeness."
+agent01_individual_p2_0004.png,approved,scene-008,false,"Reviewed contour, product and completeness."
+agent01_individual_p2_0005.png,approved,scene-009,false,"Reviewed contour, product and completeness."
+agent01_individual_p3_0001.png,approved,scene-010,false,"Reviewed contour, product and completeness."
+agent01_individual_p3_0002.png,approved,scene-011,false,"Reviewed contour, product and completeness."
+agent01_individual_p3_0003.png,approved,scene-012,false,"Reviewed contour, product and completeness."
+agent01_individual_p3_0004.png,approved,scene-013,false,"Reviewed contour, product and completeness."
+agent01_individual_p3_0005.png,approved,scene-014,false,"Reviewed contour, product and completeness."
+agent01_negative_0001.png,approved,scene-015,true,"Negativo revisado visualmente, sin productos objetivo."
+agent01_negative_0002.png,approved,scene-016,true,"Negativo revisado visualmente, sin productos objetivo."
+agent01_negative_0003.png,approved,scene-017,true,"Negativo revisado visualmente, sin productos objetivo."
+agent01_negative_0004.png,approved,scene-018,true,"Negativo revisado visualmente, sin productos objetivo."
+agent01_negative_0005.png,needs_review,scene-019,false,Objeto pequeÃƒÂ±o en el fondo de identidad dudosa; no asumir negativo.
+agent02_same_p1_0001.png,approved,scene-020,false,"Reviewed contour, product and completeness."
+agent02_same_p1_0002.png,approved,scene-021,false,"Reviewed contour, product and completeness."
+agent02_same_p1_0003.png,needs_review,scene-022,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0004.png,approved,scene-023,false,"Reviewed contour, product and completeness."
+agent02_same_p1_0005.png,approved,scene-024,false,"Reviewed contour, product and completeness."
+agent02_same_p1_0006.png,approved,scene-025,false,"Reviewed contour, product and completeness."
+agent02_same_p1_0007.png,needs_review,scene-026,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0008.png,needs_review,scene-027,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0009.png,approved,scene-028,false,"Reviewed contour, product and completeness."
+agent02_same_p1_0010.png,needs_review,scene-029,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0011.png,needs_review,scene-030,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0012.png,needs_review,scene-031,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0013.png,approved,scene-032,false,"Reviewed contour, product and completeness."
+agent02_same_p1_0014.png,needs_review,scene-033,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0015.png,needs_review,scene-034,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0016.png,needs_review,scene-035,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0017.png,needs_review,scene-036,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0018.png,needs_review,scene-037,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p1_0019.png,approved,scene-038,false,"Reviewed contour, product and completeness."
+agent02_same_p2_0001.png,needs_review,scene-039,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p2_0002.png,approved,scene-040,false,"Reviewed contour, product and completeness."
+agent02_same_p2_0003.png,needs_review,scene-041,false,Cajas contiguas/apiladas con propuestas fusionadas o incompletas; revisar contornos individuales antes de usar.
+agent02_same_p2_0004.png,approved,scene-042,false,"Reviewed contour, product and completeness."
+agent02_same_p2_0005.png,approved,scene-043,false,"Reviewed contour, product and completeness."
+agent02_same_p2_0006.png,approved,scene-044,false,"Reviewed contour, product and completeness."
+agent02_same_p2_0007.png,needs_review,scene-045,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0008.png,needs_review,scene-046,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0009.png,approved,scene-047,false,"Reviewed contour, product and completeness."
+agent02_same_p2_0010.png,needs_review,scene-048,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0011.png,needs_review,scene-049,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0012.png,needs_review,scene-050,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0013.png,approved,scene-051,false,"Reviewed contour, product and completeness."
+agent02_same_p2_0014.png,approved,scene-052,false,"Reviewed contour, product and completeness."
+agent02_same_p2_0015.png,approved,scene-053,false,"Reviewed contour, product and completeness."
+agent02_same_p2_0016.png,needs_review,scene-054,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0017.png,needs_review,scene-055,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p2_0018.png,needs_review,scene-056,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0001.png,approved,scene-057,false,AÃƒÂ±adido contorno de caja amarilla delantera omitida por el asistente.
+agent02_same_p3_0002.png,needs_review,scene-058,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0003.png,needs_review,scene-059,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0004.png,approved,scene-060,false,"Reviewed contour, product and completeness."
+agent02_same_p3_0005.png,approved,scene-061,false,Tres cajas identificadas visualmente; contornos aÃƒÂ±adidos manualmente.
+agent02_same_p3_0006.png,approved,scene-062,false,"Reviewed contour, product and completeness."
+agent02_same_p3_0007.png,needs_review,scene-063,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0008.png,needs_review,scene-064,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0009.png,approved,scene-065,false,"Reviewed contour, product and completeness."
+agent02_same_p3_0010.png,needs_review,scene-066,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0011.png,needs_review,scene-067,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0012.png,needs_review,scene-068,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0013.png,approved,scene-069,false,"Reviewed contour, product and completeness."
+agent02_same_p3_0014.png,needs_review,scene-070,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0015.png,needs_review,scene-071,false,Apilamiento o contacto entre cajas: las propuestas no delimitan todas las instancias; requiere revisiÃƒÂ³n individual.
+agent02_same_p3_0016.png,needs_review,scene-072,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent02_same_p3_0017.png,needs_review,scene-073,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent02_same_p3_0018.png,needs_review,scene-074,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0001.png,needs_review,scene-075,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0002.png,needs_review,scene-076,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0003.png,approved,scene-077,false,TURIA corregida por logo visible; aÃƒÂ±adida CACAOLAT trasera derecha.
+agent03_mix_p1_p2_0004.png,needs_review,scene-078,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0005.png,needs_review,scene-079,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0006.png,needs_review,scene-080,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_0007.png,approved,scene-081,false,"Reviewed contour, product and completeness."
+agent03_mix_p1_p2_0008.png,needs_review,scene-082,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0001.png,needs_review,scene-083,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0002.png,needs_review,scene-084,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0003.png,approved,scene-085,false,"Reviewed contour, product and completeness."
+agent03_mix_p1_p2_p3_0004.png,needs_review,scene-086,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0005.png,needs_review,scene-087,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0006.png,needs_review,scene-088,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0007.png,needs_review,scene-089,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p2_p3_0008.png,approved,scene-090,false,"Reviewed contour, product and completeness."
+agent03_mix_p1_p3_0001.png,needs_review,scene-091,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p3_0002.png,approved,scene-092,false,"Reviewed contour, product and completeness."
+agent03_mix_p1_p3_0003.png,needs_review,scene-093,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p3_0004.png,approved,scene-094,false,"Reviewed contour, product and completeness."
+agent03_mix_p1_p3_0005.png,needs_review,scene-095,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p3_0006.png,approved,scene-096,false,"Reviewed contour, product and completeness."
+agent03_mix_p1_p3_0007.png,needs_review,scene-097,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p1_p3_0008.png,needs_review,scene-098,false,Propuestas incompletas o fusionadas y/o referencias del fondo sin contorno fiable; no usar etiquetas parciales.
+agent03_mix_p2_p3_0001.png,needs_review,scene-099,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent03_mix_p2_p3_0002.png,needs_review,scene-100,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent03_mix_p2_p3_0003.png,needs_review,scene-101,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent03_mix_p2_p3_0004.png,approved,scene-102,false,"Reviewed contour, product and completeness."
+agent03_mix_p2_p3_0005.png,needs_review,scene-103,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent03_mix_p2_p3_0006.png,approved,scene-104,false,"Reviewed contour, product and completeness."
+agent03_mix_p2_p3_0007.png,needs_review,scene-105,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent03_mix_p2_p3_0008.png,needs_review,scene-106,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_high_0001.png,needs_review,scene-107,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_high_0002.png,needs_review,scene-108,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_high_0003.png,needs_review,scene-109,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0001.png,approved,scene-110,false,"Reviewed contour, product and completeness."
+agent04_difficult_low_0002.png,needs_review,scene-111,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0003.png,needs_review,scene-112,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0004.png,needs_review,scene-113,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0005.png,approved,scene-114,false,"Reviewed contour, product and completeness."
+agent04_difficult_low_0006.png,needs_review,scene-115,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0007.png,needs_review,scene-116,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0008.png,needs_review,scene-117,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0009.png,needs_review,scene-118,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0010.png,needs_review,scene-119,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0011.png,needs_review,scene-120,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0012.png,approved,scene-121,false,"Reviewed contour, product and completeness."
+agent04_difficult_low_0013.png,needs_review,scene-122,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0014.png,needs_review,scene-123,false,"RevisiÃƒÂ³n necesaria: instancias omitidas/fusionadas, oclusiÃƒÂ³n o cajas del fondo de delimitaciÃƒÂ³n dudosa."
+agent04_difficult_low_0015.png,approved,scene-124,false,Ajuste final del borde superior DAMM tras revisar la superposiciÃ³n final.
+agent04_difficult_low_0016.png,approved,scene-125,false,"Reviewed contour, product and completeness."
+agent04_difficult_low_0017.png,needs_review,scene-126,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0018.png,needs_review,scene-127,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0019.png,approved,scene-128,false,"Reviewed contour, product and completeness."
+agent04_difficult_low_0020.png,needs_review,scene-129,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0021.png,approved,scene-130,false,"Reviewed contour, product and completeness."
+agent04_difficult_low_0022.png,needs_review,scene-131,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0023.png,needs_review,scene-132,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0024.png,needs_review,scene-133,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0025.png,needs_review,scene-134,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0026.png,needs_review,scene-135,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0027.png,needs_review,scene-136,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0028.png,approved,scene-137,false,"Reviewed contour, product and completeness."
+agent04_difficult_low_0029.png,needs_review,scene-138,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_low_0030.png,approved,scene-139,false,"Reviewed contour, product and completeness."
+agent04_difficult_medium_0001.png,approved,scene-140,false,"Reviewed contour, product and completeness."
+agent04_difficult_medium_0002.png,needs_review,scene-141,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent04_difficult_medium_0003.png,approved,scene-142,false,"Reviewed contour, product and completeness."
+agent05_occlusion_0001.png,approved,scene-143,false,"Reviewed contour, product and completeness."
+agent05_occlusion_0002.png,needs_review,scene-144,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0003.png,needs_review,scene-145,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0004.png,approved,scene-146,false,TURIA clasificada visualmente por cuerpo/logotipo; rechazadas propuestas sobre film y mÃƒÂ¡quina.
+agent05_occlusion_0005.png,needs_review,scene-147,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0006.png,needs_review,scene-148,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0007.png,needs_review,scene-149,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0008.png,needs_review,scene-150,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0009.png,needs_review,scene-151,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0010.png,needs_review,scene-152,false,"Propuestas incompletas o identidad/contorno incierto por apilamiento, fondo oclusivo o manipulaciÃƒÂ³n."
+agent05_occlusion_0011.png,needs_review,scene-153,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0012.png,needs_review,scene-154,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0013.png,needs_review,scene-155,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0014.png,approved,scene-156,false,"Reviewed contour, product and completeness."
+agent05_occlusion_0015.png,needs_review,scene-157,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0016.png,needs_review,scene-158,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0017.png,needs_review,scene-159,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0018.png,needs_review,scene-160,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0019.png,needs_review,scene-161,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0020.png,needs_review,scene-162,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0021.png,needs_review,scene-163,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0022.png,needs_review,scene-164,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0023.png,needs_review,scene-165,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0024.png,needs_review,scene-166,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0025.png,needs_review,scene-167,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0026.png,needs_review,scene-168,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0027.png,needs_review,scene-169,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0028.png,needs_review,scene-170,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0029.png,approved,scene-171,false,"Reviewed contour, product and completeness."
+agent05_occlusion_0030.png,needs_review,scene-172,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0031.png,needs_review,scene-173,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0032.png,needs_review,scene-174,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0033.png,needs_review,scene-175,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0034.png,needs_review,scene-176,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_occlusion_0035.png,needs_review,scene-177,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+agent05_picking_place_0001.png,approved,scene-178,false,"Tres cajas visibles, incluida DAMM en las manos del operario; TURIA corregida por apariencia/logotipo."
+img_001.png,needs_review,scene-179,false,OclusiÃƒÂ³n/apilamiento/manipulaciÃƒÂ³n con contornos incompletos o fusionados; revisar antes de incorporarla.
+img_002.png,approved,scene-180,false,"Reviewed contour, product and completeness."
+img_003.png,needs_review,scene-181,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_004.png,approved,scene-182,false,Seis cajas CACAOLAT anotadas manualmente por contorno visible; no una caja por pila.
+img_005.png,needs_review,scene-183,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_006.png,needs_review,scene-184,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_007.png,needs_review,scene-185,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_008.png,approved,scene-186,false,"Reviewed contour, product and completeness."
+img_009.png,needs_review,scene-187,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_010.png,needs_review,scene-188,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_011.png,approved,scene-189,false,"Reviewed contour, product and completeness."
+img_012.png,needs_review,scene-190,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_013.png,needs_review,scene-191,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_014.png,approved,scene-192,false,"Reviewed contour, product and completeness."
+img_015.png,needs_review,scene-193,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_016.png,approved,scene-194,false,"Reviewed contour, product and completeness."
+img_017.png,needs_review,scene-195,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_018.png,needs_review,scene-196,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_019.png,needs_review,scene-197,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_020.png,approved,scene-198,false,"Reviewed contour, product and completeness."
+img_021.png,approved,scene-199,false,"Reviewed contour, product and completeness."
+img_022.png,needs_review,scene-200,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_023.png,needs_review,scene-201,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_024.png,approved,scene-202,false,"Reviewed contour, product and completeness."
+img_025.png,needs_review,scene-203,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_026.png,needs_review,scene-204,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_027.png,needs_review,scene-205,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_028.png,needs_review,scene-206,false,Cajas apiladas/contiguas no separadas de forma completa por las propuestas; pendientes de revisiÃƒÂ³n de instancias.
+img_029.png,needs_review,scene-207,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_030.png,needs_review,scene-208,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_031.png,approved,scene-209,false,"Seis cajas, dos por columna; anotadas individualmente, no agrupadas por pila."
+img_032.png,needs_review,scene-210,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_033.png,approved,scene-211,false,"Reviewed contour, product and completeness."
+img_034.png,approved,scene-212,false,"Reviewed contour, product and completeness."
+img_035.png,needs_review,scene-213,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_036.png,needs_review,scene-214,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_037.png,needs_review,scene-215,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_038.png,approved,scene-216,false,"Reviewed contour, product and completeness."
+img_039.png,needs_review,scene-217,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_040.png,needs_review,scene-218,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_041.png,needs_review,scene-219,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_042.png,needs_review,scene-220,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_043.png,needs_review,scene-221,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_044.png,needs_review,scene-222,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_045.png,needs_review,scene-223,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_046.png,needs_review,scene-224,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_047.png,needs_review,scene-225,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_048.png,approved,scene-226,false,"Reviewed contour, product and completeness."
+img_049.png,needs_review,scene-227,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+img_050.png,approved,scene-228,false,"Reviewed contour, product and completeness."
+realistic_001.png,needs_review,scene-229,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+realistic_002.png,approved,scene-230,false,"Reviewed contour, product and completeness."
+realistic_003.png,needs_review,scene-231,false,RevisiÃƒÂ³n pendiente de contornos/instancias del primer plano o cajas de referencia visibles en el fondo.
+realistic_004.png,approved,scene-232,false,"Reviewed contour, product and completeness."
+realistic_005.png,approved,scene-233,false,"Reviewed contour, product and completeness."
+realistic_006.png,approved,scene-234,false,"Reviewed contour, product and completeness."
+realistic_007.png,approved,scene-235,false,"Reviewed contour, product and completeness."
+realistic_008.png,approved,scene-236,false,"Reviewed contour, product and completeness."
+realistic_009.png,approved,scene-237,false,"Reviewed contour, product and completeness."
+realistic_010.png,approved,scene-238,false,"Reviewed contour, product and completeness."
+realistic_011.png,needs_review,scene-239,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_012.png,needs_review,scene-240,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_013.png,approved,scene-241,false,"Reviewed contour, product and completeness."
+realistic_014.png,approved,scene-242,false,"Reviewed contour, product and completeness."
+realistic_015.png,needs_review,scene-243,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_016.png,needs_review,scene-244,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_017.png,needs_review,scene-245,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_018.png,needs_review,scene-246,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_019.png,needs_review,scene-247,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_020.png,approved,scene-248,false,"Reviewed contour, product and completeness."
+realistic_021.png,needs_review,scene-249,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_022.png,needs_review,scene-250,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_023.png,needs_review,scene-251,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_024.png,approved,scene-252,false,"Reviewed contour, product and completeness."
+realistic_025.png,approved,scene-253,false,"Reviewed contour, product and completeness."
+realistic_026.png,approved,scene-254,false,"Reviewed contour, product and completeness."
+realistic_027.png,needs_review,scene-255,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_028.png,approved,scene-256,false,"Reviewed contour, product and completeness."
+realistic_029.png,needs_review,scene-257,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_030.png,approved,scene-258,false,"Reviewed contour, product and completeness."
+realistic_031.png,needs_review,scene-259,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_032.png,needs_review,scene-260,false,Instancias fusionadas u oclusiÃƒÂ³n/fondo sin delimitaciÃƒÂ³n fiable; necesita revisiÃƒÂ³n antes de entrenamiento.
+realistic_033.png,needs_review,scene-261,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_034.png,approved,scene-262,false,"Reviewed contour, product and completeness."
+realistic_035.png,needs_review,scene-263,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_036.png,needs_review,scene-264,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_037.png,needs_review,scene-265,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_038.png,needs_review,scene-266,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_039.png,needs_review,scene-175,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_040.png,needs_review,scene-098,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_041.png,needs_review,scene-269,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_042.png,approved,scene-090,false,"Reviewed contour, product and completeness."
+realistic_043.png,approved,scene-271,false,"Reviewed contour, product and completeness."
+realistic_044.png,needs_review,scene-177,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_045.png,needs_review,scene-106,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+realistic_046.png,approved,scene-274,false,"Reviewed contour, product and completeness."
+realistic_047.png,approved,scene-275,false,"Reviewed contour, product and completeness."
+realistic_048.png,approved,scene-038,false,"Reviewed contour, product and completeness."
+realistic_049.png,approved,scene-277,false,"Reviewed contour, product and completeness."
+realistic_050.png,needs_review,scene-278,false,OclusiÃƒÂ³n/apilamiento: no hay un conjunto completo de contornos individuales verificables en las propuestas.
+single_cacaolat_001.png,approved,scene-279,false,"Reviewed contour, product and completeness."
+single_cacaolat_002.png,approved,scene-280,false,"Reviewed contour, product and completeness."
+single_cacaolat_003.png,approved,scene-281,false,"Reviewed contour, product and completeness."
+single_cacaolat_004.png,approved,scene-282,false,"Reviewed contour, product and completeness."
+single_cacaolat_005.png,approved,scene-283,false,"Reviewed contour, product and completeness."
+single_cacaolat_006.png,approved,scene-284,false,"Reviewed contour, product and completeness."
+single_cacaolat_007.png,approved,scene-285,false,"Reviewed contour, product and completeness."
+single_cacaolat_008.png,approved,scene-286,false,"Reviewed contour, product and completeness."
+single_cacaolat_009.png,approved,scene-287,false,"Reviewed contour, product and completeness."
+single_cacaolat_010.png,approved,scene-288,false,"Reviewed contour, product and completeness."
+single_cacaolat_011.png,approved,scene-289,false,"Reviewed contour, product and completeness."
+single_cacaolat_012.png,approved,scene-290,false,"Reviewed contour, product and completeness."
+single_cacaolat_013.png,approved,scene-291,false,"Reviewed contour, product and completeness."
+single_cacaolat_014.png,approved,scene-292,false,"Reviewed contour, product and completeness."
+single_cacaolat_015.png,approved,scene-293,false,"Reviewed contour, product and completeness."
+single_cacaolat_016.png,approved,scene-294,false,"Reviewed contour, product and completeness."
+single_cacaolat_017.png,approved,scene-295,false,"Reviewed contour, product and completeness."
+single_cacaolat_018.png,needs_review,scene-296,false,Base amarilla inferior posiblemente segunda caja truncada; revisar imagen original antes de etiquetar como caja ÃƒÂºnica.
+single_cacaolat_019.png,approved,scene-297,false,"Reviewed contour, product and completeness."
+single_cacaolat_020.png,approved,scene-298,false,"Reviewed contour, product and completeness."
+single_damm_001.png,approved,scene-299,false,"Reviewed contour, product and completeness."
+single_damm_002.png,approved,scene-300,false,"Reviewed contour, product and completeness."
+single_damm_003.png,approved,scene-301,false,"Reviewed contour, product and completeness."
+single_damm_004.png,approved,scene-302,false,"Reviewed contour, product and completeness."
+single_damm_005.png,approved,scene-303,false,"Reviewed contour, product and completeness."
+single_damm_006.png,approved,scene-304,false,"Reviewed contour, product and completeness."
+single_damm_007.png,approved,scene-305,false,"Reviewed contour, product and completeness."
+single_damm_008.png,approved,scene-306,false,"Reviewed contour, product and completeness."
+single_damm_009.png,approved,scene-307,false,"Reviewed contour, product and completeness."
+single_damm_010.png,approved,scene-308,false,"Reviewed contour, product and completeness."
+single_damm_011.png,approved,scene-309,false,"Reviewed contour, product and completeness."
+single_damm_012.png,approved,scene-310,false,"Reviewed contour, product and completeness."
+single_damm_013.png,approved,scene-311,false,"Reviewed contour, product and completeness."
+single_damm_014.png,approved,scene-312,false,"Reviewed contour, product and completeness."
+single_damm_015.png,approved,scene-313,false,"Reviewed contour, product and completeness."
+single_damm_016.png,approved,scene-314,false,"Reviewed contour, product and completeness."
+single_damm_017.png,approved,scene-315,false,"Reviewed contour, product and completeness."
+single_damm_018.png,approved,scene-316,false,"Reviewed contour, product and completeness."
+single_damm_019.png,approved,scene-317,false,"Reviewed contour, product and completeness."
+single_damm_020.png,approved,scene-318,false,"Reviewed contour, product and completeness."
+single_turia_001.png,approved,scene-319,false,"Reviewed contour, product and completeness."
+single_turia_002.png,approved,scene-320,false,"Reviewed contour, product and completeness."
+single_turia_003.png,approved,scene-321,false,"Reviewed contour, product and completeness."
+single_turia_004.png,approved,scene-322,false,"Reviewed contour, product and completeness."
+single_turia_005.png,approved,scene-323,false,"Reviewed contour, product and completeness."
+single_turia_006.png,approved,scene-324,false,"Reviewed contour, product and completeness."
+single_turia_007.png,approved,scene-325,false,"Reviewed contour, product and completeness."
+single_turia_008.png,approved,scene-326,false,"Reviewed contour, product and completeness."
+single_turia_009.png,approved,scene-327,false,"Reviewed contour, product and completeness."
+single_turia_010.png,approved,scene-328,false,"Reviewed contour, product and completeness."
+single_turia_011.png,approved,scene-329,false,"Reviewed contour, product and completeness."
+single_turia_012.png,approved,scene-330,false,"Reviewed contour, product and completeness."
+single_turia_013.png,approved,scene-331,false,"Reviewed contour, product and completeness."
+single_turia_014.png,needs_review,scene-332,false,FotografÃƒÂ­a invertida con otra caja/botellas parcialmente visibles en el borde inferior: revisar nÃƒÂºmero de instancias.
+single_turia_015.png,approved,scene-333,false,"Reviewed contour, product and completeness."
+single_turia_016.png,approved,scene-334,false,"Reviewed contour, product and completeness."
+single_turia_017.png,approved,scene-335,false,TURIA por cuerpo y logotipo; corregida propuesta amarilla debida a iluminaciÃƒÂ³n cÃƒÂ¡lida.
+single_turia_018.png,approved,scene-336,false,"Reviewed contour, product and completeness."
+single_turia_019.png,approved,scene-337,false,"Reviewed contour, product and completeness."
+single_turia_020.png,approved,scene-338,false,"Reviewed contour, product and completeness."

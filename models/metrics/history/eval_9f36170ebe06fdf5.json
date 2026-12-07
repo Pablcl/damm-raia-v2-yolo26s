@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "evaluated_at": "2026-11-24T13:37:31.586377+00:00",
+  "date_note": "Fecha del archivo guardado; el evaluador antiguo no registró la hora del test.",
+  "model": {
+    "path": "models/best_v1.pt",
+    "version": "v1",
+    "imgsz": 640,
+    "secondary_imgsz": null,
+    "sha256": "d3cd8fcbcb18e404d2ff6713dfabdd53e3de4ec6ade3bc873023e5c5dd41e5b0"
+  },
+  "pipeline_fingerprint": null,
+  "images": {
+    "precision": 0.8507462686567164,
+    "recall": 0.9661016949152542,
+    "f1": 0.9047619047619047,
+    "tp": 57,
+    "fp": 10,
+    "fn": 2,
+    "map50": null,
+    "map50_95": null,
+    "image_count": 25,
+    "box_count": 59,
+    "negative_images": 0,
+    "confidence": 0.5,
+    "iou_match": 0.5,
+    "ap_min_confidence": null,
+    "ap_note": "mAP no calculada en este ensayo; solo se guardaron las métricas a confianza 0,5.",
+    "per_class": [
+      {
+        "name": "DAMM",
+        "expected": 12,
+        "tp": 11,
+        "fp": 4,
+        "fn": 1,
+        "precision": 0.7333333333333333,
+        "recall": 0.9166666666666666,
+        "f1": 0.8148148148148148
+      },
+      {
+        "name": "TURIA",
+        "expected": 33,
+        "tp": 33,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.9428571428571428,
+        "recall": 1.0,
+        "f1": 0.9705882352941176
+      },
+      {
+        "name": "CACAOLAT",
+        "expected": 14,
+        "tp": 13,
+        "fp": 4,
+        "fn": 1,
+        "precision": 0.7647058823529411,
+        "recall": 0.9285714285714286,
+        "f1": 0.8387096774193549
+      }
+    ],
+    "split": "test",
+    "domain": "synthetic"
+  },
+  "videos": [],
+  "video_scene_count": 0,
+  "limitations": [
+    "Test pequeño de 25 imágenes sintéticas, ya consultado en ajustes anteriores; no es una nueva prueba ciega.",
+    "El test no contiene palés vacíos ni negativos para medir falsas alarmas en ellos.",
+    "Las etiquetas fueron revisadas por agente visual, sin auditoría humana independiente.",
+    "El vídeo original y su recorte pertenecen a una sola escena de simulación; no son dos pruebas independientes.",
+    "Las métricas de imágenes evalúan la detección; los eventos de vídeo evalúan seguimiento y conteo.",
+    "Referencia temporal del vídeo revisada por agente, aproximada; tolerancia de emparejamiento 1,5 s."
+  ],
+  "artifact": "outputs/diagnosis_cropped/check_640",
+  "source_metrics": "outputs/diagnosis_cropped/check_640/metrics.json",
+  "training_id": "train_d3cd8fcbcb18e404",
+  "title": "v1 · ensayo a 640 px (descartado)",
+  "kind": "diagnostic",
+  "protocol": "single_scale_fixed_0.5",
+  "evaluation_id": "eval_9f36170ebe06fdf5"
+}

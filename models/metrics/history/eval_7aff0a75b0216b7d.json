@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "evaluated_at": "2026-11-24T14:04:34.761975+00:00",
+  "date_note": "Fecha del archivo guardado; el evaluador antiguo no registró la hora del test.",
+  "model": {
+    "path": "models/candidates/best_v2_candidate.pt",
+    "version": "v2_candidate",
+    "imgsz": 512,
+    "secondary_imgsz": null,
+    "sha256": "137754da0c1762935d31e4f076e71081e53ce38f639c5dddb078a6b94ae9688c"
+  },
+  "pipeline_fingerprint": null,
+  "images": {
+    "precision": 0.9365079365079365,
+    "recall": 1.0,
+    "f1": 0.9672131147540983,
+    "tp": 59,
+    "fp": 4,
+    "fn": 0,
+    "map50": 0.9947058823529412,
+    "map50_95": 0.7795651013164899,
+    "image_count": 25,
+    "box_count": 59,
+    "negative_images": 0,
+    "confidence": 0.5,
+    "iou_match": 0.5,
+    "ap_min_confidence": 0.001,
+    "ap_note": "mAP calculada con el barrido de confianza del test original.",
+    "per_class": [
+      {
+        "name": "DAMM",
+        "expected": 12,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "name": "TURIA",
+        "expected": 33,
+        "tp": 33,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "name": "CACAOLAT",
+        "expected": 14,
+        "tp": 14,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.7777777777777778,
+        "recall": 1.0,
+        "f1": 0.8750000000000001
+      }
+    ],
+    "split": "test",
+    "domain": "synthetic"
+  },
+  "videos": [
+    {
+      "filename": "Worker_loading_crates_onto_pallet_1103f431.mp4",
+      "result": "Pendiente de revisión",
+      "matched_events": 5,
+      "missed_placements": 1,
+      "missed_removals": 0,
+      "extra_events": 1,
+      "possible_double_counts": 0,
+      "final_count_error_by_sku": {
+        "SKU-001": 0,
+        "SKU-002": 0,
+        "SKU-003": 0
+      },
+      "total_absolute_count_error": 0,
+      "false_alerts": 2,
+      "missed_alerts": 0,
+      "tolerance_seconds": 1.5
+    },
+    {
+      "filename": "Worker_loading_crates_onto_pallet_1103f431_recortado.mp4",
+      "result": "Pendiente de revisión",
+      "matched_events": 4,
+      "missed_placements": 2,
+      "missed_removals": 0,
+      "extra_events": 0,
+      "possible_double_counts": 0,
+      "final_count_error_by_sku": {
+        "SKU-001": 0,
+        "SKU-002": -1,
+        "SKU-003": -1
+      },
+      "total_absolute_count_error": 2,
+      "false_alerts": 6,
+      "missed_alerts": 0,
+      "tolerance_seconds": 1.5
+    }
+  ],
+  "video_scene_count": 1,
+  "limitations": [
+    "Test pequeÃ±o de 25 imÃ¡genes sintÃ©ticas, ya consultado en ajustes anteriores; no es una nueva prueba ciega.",
+    "El test no contiene palÃ©s vacÃ­os ni negativos para medir falsas alarmas en ellos.",
+    "Las etiquetas fueron revisadas por agente visual, sin auditorÃ­a humana independiente.",
+    "El vÃ­deo original y su recorte pertenecen a una sola escena de simulaciÃ³n; no son dos pruebas independientes.",
+    "Las mÃ©tricas de imÃ¡genes evalÃºan la detecciÃ³n; los eventos de vÃ­deo evalÃºan seguimiento y conteo.",
+    "Referencia temporal del vÃ­deo revisada por agente, aproximada; tolerancia de emparejamiento 1,5 s."
+  ],
+  "artifact": "outputs/refinement_v2/evaluation_candidate",
+  "source_metrics": "outputs/refinement_v2/evaluation_candidate/metrics.json",
+  "training_id": "train_137754da0c176293",
+  "title": "v2 candidato · no activado",
+  "kind": "model_test",
+  "protocol": "single_scale_0.001",
+  "evaluation_id": "eval_7aff0a75b0216b7d"
+}

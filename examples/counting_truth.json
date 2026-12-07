@@ -1,0 +1,12 @@
+{
+  "description": "Formato de ejemplo con eventos controlados. No corresponde a un vídeo real.",
+  "events": [
+    {"kind": "placed", "sku": "SKU-001", "time": 3.0},
+    {"kind": "placed", "sku": "SKU-002", "time": 7.0},
+    {"kind": "removed", "sku": "SKU-002", "time": 11.0}
+  ],
+  "alerts": [
+    {"kind": "wrong_product", "sku": "SKU-002", "time": 7.0},
+    {"kind": "removal", "sku": "SKU-002", "time": 11.0}
+  ]
+}

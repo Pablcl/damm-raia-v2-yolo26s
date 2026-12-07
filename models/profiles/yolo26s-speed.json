@@ -1,0 +1,7 @@
+{
+  "multiscale": false,
+  "min_confidence": 0.25,
+  "version": "v2-yolo26s-speed-experimental",
+  "weights": "candidates/yolo26s-speed.pt",
+  "imgsz": 320
+}

@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-11-25T19:44:25.468249+00:00",
+  "evaluated_at": "2026-11-25T19:45:46.303817+00:00",
+  "model": {
+    "path": "models/best_v1.pt",
+    "version": "v1",
+    "imgsz": 512,
+    "sha256": "d3cd8fcbcb18e404d2ff6713dfabdd53e3de4ec6ade3bc873023e5c5dd41e5b0",
+    "color_policy": "localized_agreement_only_v1",
+    "inference_policy": "corroborated_multiscale_v1",
+    "secondary_imgsz": 640
+  },
+  "pipeline_fingerprint": "94b5dd7aed809dfcc73edbddf4622d274d611fdae5eab7286a401622564f52e1",
+  "images": {
+    "tp": 58,
+    "fp": 7,
+    "fn": 1,
+    "precision": 0.8923076923076924,
+    "recall": 0.9830508474576272,
+    "f1": 0.9354838709677421,
+    "map50": 0.9882352941176472,
+    "map50_95": 0.758263382042794,
+    "image_count": 25,
+    "box_count": 59,
+    "negative_images": 0,
+    "confidence": 0.5,
+    "iou_match": 0.5,
+    "ap_min_confidence": 0.1,
+    "ap_note": "AP calculada sobre las propuestas que conserva la aplicación desde confianza 0,1; no incluye propuestas descartadas por debajo de ese valor.",
+    "per_class": [
+      {
+        "name": "DAMM",
+        "tp": 12,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1": 0.9600000000000001,
+        "expected": 12
+      },
+      {
+        "name": "TURIA",
+        "tp": 33,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.8918918918918919,
+        "recall": 1.0,
+        "f1": 0.9428571428571428,
+        "expected": 33
+      },
+      {
+        "name": "CACAOLAT",
+        "tp": 13,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.8666666666666667,
+        "recall": 0.9285714285714286,
+        "f1": 0.896551724137931,
+        "expected": 14
+      }
+    ],
+    "per_image": [
+      {
+        "filename": "agent01_individual_p1_0002.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "agent01_individual_p2_0002.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "agent01_individual_p2_0003.png",
+        "expected": 1,
+        "predicted": 0,
+        "matched": 0
+      },
+      {
+        "filename": "agent01_individual_p2_0004.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "agent02_same_p1_0005.png",
+        "expected": 3,
+        "predicted": 3,
+        "matched": 3
+      },
+      {
+        "filename": "agent02_same_p1_0006.png",
+        "expected": 4,
+        "predicted": 4,
+        "matched": 4
+      },
+      {
+        "filename": "agent02_same_p1_0019.png",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2
+      },
+      {
+        "filename": "agent02_same_p2_0004.png",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2
+      },
+      {
+        "filename": "agent02_same_p3_0001.png",
+        "expected": 4,
+        "predicted": 4,
+        "matched": 4
+      },
+      {
+        "filename": "agent04_difficult_low_0001.png",
+        "expected": 3,
+        "predicted": 3,
+        "matched": 3
+      },
+      {
+        "filename": "agent04_difficult_low_0019.png",
+        "expected": 4,
+        "predicted": 5,
+        "matched": 4
+      },
+      {
+        "filename": "agent04_difficult_low_0021.png",
+        "expected": 4,
+        "predicted": 5,
+        "matched": 4
+      },
+      {
+        "filename": "agent04_difficult_low_0028.png",
+        "expected": 3,
+        "predicted": 6,
+        "matched": 3
+      },
+      {
+        "filename": "agent04_difficult_medium_0001.png",
+        "expected": 5,
+        "predicted": 5,
+        "matched": 5
+      },
+      {
+        "filename": "agent05_occlusion_0004.png",
+        "expected": 3,
+        "predicted": 3,
+        "matched": 3
+      },
+      {
+        "filename": "img_014.png",
+        "expected": 5,
+        "predicted": 6,
+        "matched": 5
+      },
+      {
+        "filename": "img_016.png",
+        "expected": 4,
+        "predicted": 5,
+        "matched": 4
+      },
+      {
+        "filename": "realistic_048.png",
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2
+      },
+      {
+        "filename": "single_cacaolat_006.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_cacaolat_007.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_cacaolat_013.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_damm_009.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_damm_019.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_turia_012.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      },
+      {
+        "filename": "single_turia_019.png",
+        "expected": 1,
+        "predicted": 1,
+        "matched": 1
+      }
+    ],
+    "dataset_sha256": "27a3e58cd7be6fcde63443740e4405fb39c6e50216921cb6c7abe6897aad2068",
+    "split": "test",
+    "domain": "synthetic"
+  },
+  "videos": [
+    {
+      "filename": "Worker_loading_crates_onto_pallet_1103f431.mp4",
+      "matched_events": 6,
+      "missed_placements": 0,
+      "missed_removals": 0,
+      "extra_events": 0,
+      "possible_double_counts": 0,
+      "final_count_error_by_sku": {
+        "SKU-002": 0,
+        "SKU-001": 0,
+        "SKU-003": 0
+      },
+      "total_absolute_count_error": 0,
+      "false_alerts": 0,
+      "missed_alerts": 0,
+      "tolerance_seconds": 1.5,
+      "result": "Correcto",
+      "inventory": {
+        "SKU-001": 2,
+        "SKU-002": 2,
+        "SKU-003": 2
+      },
+      "error_alerts": 0,
+      "review_alerts": 0,
+      "video": "C:\\Users\\monde\\Downloads\\Worker_loading_crates_onto_pallet_1103f431.mp4",
+      "video_sha256": "a806efa6bfb4db52d54f9ff4d63c1eef82dd77d7ec63e64d5d3298de268926c1",
+      "source_group": "worker_loading_1103f431",
+      "model": {
+        "path": "C:\\Users\\monde\\VSCodeProjects\\Proyecto DAMM\\models\\best_v1.pt",
+        "version": "evaluation",
+        "imgsz": 512,
+        "sha256": "d3cd8fcbcb18e404d2ff6713dfabdd53e3de4ec6ade3bc873023e5c5dd41e5b0",
+        "color_policy": "localized_agreement_only_v1",
+        "inference_policy": "corroborated_multiscale_v1",
+        "secondary_imgsz": 640
+      },
+      "processing_fps": 7.331826235731981,
+      "counting_policy": "placement_memory_v2"
+    },
+    {
+      "filename": "Worker_loading_crates_onto_pallet_1103f431_recortado.mp4",
+      "matched_events": 6,
+      "missed_placements": 0,
+      "missed_removals": 0,
+      "extra_events": 0,
+      "possible_double_counts": 0,
+      "final_count_error_by_sku": {
+        "SKU-003": 0,
+        "SKU-002": 0,
+        "SKU-001": 0
+      },
+      "total_absolute_count_error": 0,
+      "false_alerts": 0,
+      "missed_alerts": 0,
+      "tolerance_seconds": 1.5,
+      "result": "Correcto",
+      "inventory": {
+        "SKU-001": 2,
+        "SKU-002": 2,
+        "SKU-003": 2
+      },
+      "error_alerts": 0,
+      "review_alerts": 0,
+      "video": "C:\\Users\\monde\\Downloads\\Worker_loading_crates_onto_pallet_1103f431_recortado.mp4",
+      "video_sha256": "794217d563d38ac2d4491e04d2f9d0a7ee101404ef247a1fc52e4bcdaa2f7e13",
+      "source_group": "worker_loading_1103f431",
+      "model": {
+        "path": "C:\\Users\\monde\\VSCodeProjects\\Proyecto DAMM\\models\\best_v1.pt",
+        "version": "evaluation",
+        "imgsz": 512,
+        "sha256": "d3cd8fcbcb18e404d2ff6713dfabdd53e3de4ec6ade3bc873023e5c5dd41e5b0",
+        "color_policy": "localized_agreement_only_v1",
+        "inference_policy": "corroborated_multiscale_v1",
+        "secondary_imgsz": 640
+      },
+      "processing_fps": 8.842710290722003,
+      "counting_policy": "placement_memory_v2"
+    }
+  ],
+  "video_scene_count": 1,
+  "limitations": [
+    "Test pequeño de 25 imágenes sintéticas, ya consultado en ajustes anteriores; no es una nueva prueba ciega.",
+    "El test no contiene palés vacíos ni negativos para medir falsas alarmas en ellos.",
+    "Las etiquetas fueron revisadas por agente visual, sin auditoría humana independiente.",
+    "El vídeo original y su recorte pertenecen a una sola escena de simulación; no son dos pruebas independientes.",
+    "Las métricas de imágenes evalúan la detección; los eventos de vídeo evalúan seguimiento y conteo.",
+    "Referencia temporal del vídeo revisada por agente, aproximada; tolerancia de emparejamiento 1,5 s."
+  ],
+  "artifact": "outputs\\model_metrics\\20261125_current",
+  "title": "v1 · configuración actual",
+  "training_id": "train_d3cd8fcbcb18e404",
+  "kind": "runtime_test",
+  "protocol": "corroborated_floor_0.1",
+  "evaluation_id": "eval_709015a847813a09"
+}

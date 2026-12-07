@@ -1,0 +1,11 @@
+{
+  "version": "v2-yolo26s-campaign",
+  "weights": "candidates/yolo26s-campaign.pt",
+  "imgsz": 416,
+  "multiscale": false,
+  "min_confidence": 0.25,
+  "name": "YOLO26s",
+  "detector_confidence": 0.1,
+  "nms_iou": 0.5,
+  "nms": true
+}

@@ -1,0 +1,7 @@
+{
+  "imgsz": 320,
+  "version": "v2-yolo26m-refined-experimental",
+  "weights": "candidates/yolo26m-refined.pt",
+  "multiscale": false,
+  "min_confidence": 0.35
+}

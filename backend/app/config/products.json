@@ -1,0 +1,26 @@
+[
+  {
+    "class_id": 0,
+    "class_name": "DAMM",
+    "sku": "SKU-001",
+    "product": "DAMM",
+    "color": "#ab253c",
+    "visual_color": "red"
+  },
+  {
+    "class_id": 1,
+    "class_name": "TURIA",
+    "sku": "SKU-002",
+    "product": "TURIA",
+    "color": "#668aaf",
+    "visual_color": "dark"
+  },
+  {
+    "class_id": 2,
+    "class_name": "CACAOLAT",
+    "sku": "SKU-003",
+    "product": "CACAOLAT",
+    "color": "#d7a334",
+    "visual_color": "yellow"
+  }
+]
